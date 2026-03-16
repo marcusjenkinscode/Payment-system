@@ -1,0 +1,26 @@
+{
+  "name": "payment-system",
+  "version": "1.0.0",
+  "description": "Simple payment processing REST API using Node.js, Express, and JSON file storage.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marcusjenkinscode/Payment-system.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/marcusjenkinscode/Payment-system/issues"
+  },
+  "homepage": "https://github.com/marcusjenkinscode/Payment-system#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "uuid": "^13.0.0"
+  }
+}
